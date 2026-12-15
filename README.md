@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hey, I'm 3bdelhaady 👋
+# Hey, I'm Mahmoud Abdelhady 👋
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Mobile+%26+Backend+Developer;Frontend+%26+Data+Explorer;Building+with+code+and+curiosity" alt="Animated introduction" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Product+Engineer;Solutions+Architect" alt="Animated introduction" /></a>
 
 ![Profile views](https://komarev.com/ghpvc/?username=3bdelhaady&amp;style=for-the-badge&amp;color=36BCF7)
 
