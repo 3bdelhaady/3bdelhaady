@@ -1,29 +1,81 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=100&color=08F700&width=435&lines=Hello+world+!;My+name+is+Mahmoud+Abdelhady;I+study+computer+science;Passionate+about+front-end;Nice+to+meet+you)](https://git.io/typing-svg)
----------------------------------------------------------------------------------------------------------------------------------------------------------
-
-* 🌍  I'm based in Arment, Luxor, Egypt
-* ✉️  You can contact me at [mahmoudabdelhady102@gmail.com](mailto:mahmoudabdelhady102@gmail.com)
-* ⚡  I enjoy spending my free time solving problems and improving my skills.
+# 👋 Hello World! I'm Mahmoud Abdelhady
 
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=3bdelhaady" alt="3bdelhaady" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+I'm a Computer Science student at **South Valley National University (SVNU), Egypt**, passionate about technology and software development.
 
-### Skills
+- 🌍 Based in Luxor, Egypt.
+- 🎓 Studying Computer Science at SVNU.
+- 💻 Interested in Software Development, Flutter, and Data Analytics.
+- 🚀 Enjoy building projects, solving problems, and exploring new technologies.
+- 📫 Reach me at: [**mahmoudabdelhady102@gmail.com**](mailto\:mahmoudabdelhady102@gmail.com)
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-</p>
+---
 
-### Socials
+### 🏆 GitHub Trophies
 
-<p align="left"> <a href="https://discord.com/users/3bdelhady_" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.facebook.com/profile.php?id=100026249209012" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/3bdelhaady" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/ma7m0ud_3bdelhady" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/%D0%BCa%D0%BD%D0%BCo%CF%85d-3bdelhady-4926432a4" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/aodpoo1" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
+\<p align="left">
+&#x20; \<a href="[https://github.com/ryo-ma/github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy)">
+&#x20;   \<img src="[https://github-profile-trophy.vercel.app/?username=3bdelhaady&theme=darkhub&no-frame=true&column=7](https://github-profile-trophy.vercel.app/?username=3bdelhaady\&theme=darkhub\&no-frame=true\&column=7)" alt="GitHub Trophies" />
+&#x20; \</a>
+\</p>
 
+---
 
-<br clear="both">
+### 🛠️ Skills & Technologies
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=3bdelhaady&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=false&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="165" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=3bdelhaady&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2" height="165" alt="languages graph"  />
-</div>
+**Programming Languages**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,javascript,dart](https://skillicons.dev/icons?i=cpp,python,javascript,dart)" />
+\</p>
+
+**Frontend Development**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react](https://skillicons.dev/icons?i=html,css,bootstrap,react)" />
+\</p>
+
+**Mobile Development**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" />
+\</p>
+
+**Tools & Technologies**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,nodejs](https://skillicons.dev/icons?i=git,github,vscode,linux,nodejs)" />
+\</p>
+
+---
+
+### 📊 GitHub Statistics
+
+\<div align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=3bdelhaady&show_icons=true&theme=dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=3bdelhaady\&show_icons=true\&theme=dark\&hide_border=true\&count_private=true)" alt="GitHub Stats" />
+
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=3bdelhaady&layout=compact&theme=dark&hide_border=true&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=3bdelhaady\&layout=compact\&theme=dark\&hide_border=true\&langs_count=6)" alt="Top Languages" />
+\</div>
+
+---
+
+### 🔥 Contribution Streak
+
+\<div align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=3bdelhaady&theme=dark&hide_border=true](https://streak-stats.demolab.com?user=3bdelhaady\&theme=dark\&hide_border=true)" alt="GitHub Streak" />
+\</div>
+
+---
+
+### 🌐 Connect With Me
+
+\<p align="left">   \<a href="[https://github.com/3bdelhaady](https://github.com/3bdelhaady)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="36" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/%D0%BCa%D0%bd%D0%bco%CF%85d-3bdelhady-4926432a4](https://www.linkedin.com/in/%D0%BCa%D0%bd%D0%bco%CF%85d-3bdelhady-4926432a4)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="36" alt="LinkedIn" />   \</a>   \<a href="[https://www.facebook.com/profile.php?id=100026249209012](https://www.facebook.com/profile.php?id=100026249209012)">     \<img src="[https://img.icons8.com/color/48/facebook-new.png](https://img.icons8.com/color/48/facebook-new.png)" width="36" alt="Facebook" />   \</a>   \<a href="[https://www.instagram.com/ma7m0ud_3bdelhady](https://www.instagram.com/ma7m0ud_3bdelhady)">     \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="36" alt="Instagram" />   \</a>   \<a href="[https://discord.com/users/3bdelhady\_](https://discord.com/users/3bdelhady_)">     \<img src="[https://skillicons.dev/icons?i=discord](https://skillicons.dev/icons?i=discord)" width="36" alt="Discord" />   \</a>   \<a href="[https://x.com/aodpoo1](https://x.com/aodpoo1)">     \<img src="[https://skillicons.dev/icons?i=twitter](https://skillicons.dev/icons?i=twitter)" width="36" alt="X (Twitter)" />   \</a> \</p>
+
+---
+
+\<div align="center">
+
+### 💡 "Learning, Building, and Growing Every Day."
+
+\</div>
