@@ -12,16 +12,16 @@
 
 ## 🧑‍💻 What I Work With
 
-### 📱 Mobile & Backend
+### 🖥️ Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,cs,dotnet,django,python&amp;perline=7" alt="Flutter, Dart, Firebase, C sharp, .NET, Django, Python" />
+  <img src="https://skillicons.dev/icons?i=firebase,cs,dotnet,django,python&amp;perline=5" alt="Firebase, C sharp, .NET, Django, Python" />
 </p>
 
-### 🌐 Frontend
+### 📱 Mobile & 🌐 Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,vite&amp;perline=5" alt="HTML, CSS, JavaScript, React, Vite" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,javascript,react,vite&amp;perline=7" alt="Flutter, Dart, HTML, CSS, JavaScript, React, Vite" />
 </p>
 
 ### 📊 Data Analytics & Machine Learning
@@ -59,20 +59,5 @@
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&amp;logo=canva&amp;logoColor=white" alt="Canva" />
   <img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=flat-square&amp;logo=microsoftword&amp;logoColor=white" alt="Microsoft Word" />
   <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&amp;logo=microsoftexcel&amp;logoColor=white" alt="Microsoft Excel" />
-  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&amp;logo=microsoftpowerpoint&amp;logoColor=white" alt="Microsoft PowerPoint" />
+  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&amp;logo=microsoftpowerpoint&amp;logoColor=white" alt="PowerPoint" />
 </p>
-
----
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=3bdelhaady&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3bdelhaady&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used programming languages" />
-
-<img src="https://streak-stats.demolab.com?user=3bdelhaady&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=3bdelhaady&amp;theme=tokyo-night&amp;hide_border=true" alt="GitHub contribution activity graph" />
-
-</div>
