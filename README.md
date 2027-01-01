@@ -12,6 +12,25 @@
 
 ## 🧑‍💻 What I Work With
 
+### 🚀 DevOps & Cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,kubernetes,terraform,githubactions,nginx&amp;perline=6" alt="Docker, AWS, Kubernetes, Terraform, GitHub Actions, Nginx" />
+</p>
+
+### 📈 Technical Business Development & Product
+
+<p>
+  <img src="https://img.shields.io/badge/Product--Market_Fit-2563EB?style=flat-square" alt="Product-market fit" />
+  <img src="https://img.shields.io/badge/Customer_Discovery-0F766E?style=flat-square" alt="Customer discovery" />
+  <img src="https://img.shields.io/badge/Market_Research-7C3AED?style=flat-square" alt="Market research" />
+  <img src="https://img.shields.io/badge/Technical_Sales-DC2626?style=flat-square" alt="Technical sales" />
+  <img src="https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&amp;logo=hubspot&amp;logoColor=white" alt="HubSpot" />
+  <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&amp;logo=salesforce&amp;logoColor=white" alt="Salesforce" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&amp;logo=jira&amp;logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&amp;logo=googleanalytics&amp;logoColor=white" alt="Google Analytics" />
+</p>
+
 ### 🖥️ Backend
 
 <p>
@@ -36,10 +55,10 @@
   <img src="https://img.shields.io/badge/ggplot2-447099?style=flat-square&amp;logo=R&amp;logoColor=white" alt="ggplot2" />
 </p>
 
-### 🗄️ Databases & DevOps
+### 🗄️ Databases & APIs
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github&amp;perline=6" alt="MySQL, PostgreSQL, MongoDB, Docker, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&amp;perline=3" alt="MySQL, PostgreSQL, MongoDB" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="Entity Framework Core" />
   <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square" alt="REST API" />
